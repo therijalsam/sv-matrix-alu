@@ -1,0 +1,21 @@
+# Simulation output
+*.vcd
+*.vvp
+*.out
+*.log
+
+# Build directories
+build/
+simulation/
+
+# Editor configuration
+.vscode/
+
+# FPGA development files
+.Xil/
+*.jou
+*.wdb
+*.wcfg
+*.cache
+*.runs
+*.sim
